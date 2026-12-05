@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+scipy
+scikit-learn
+tensorflow
+boto3
+jupyter

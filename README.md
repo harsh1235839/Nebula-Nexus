@@ -1,5 +1,12 @@
 # Nebula Nexus
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
 Nebula Nexus is an AI-powered platform designed for dynamic and efficient resource management in cloud environments. It utilizes advanced AI models and real-time data processing to predict future resource demand, optimize allocation, and ensure cost-effective scalability.
 
 ## Features
@@ -80,9 +87,29 @@ Imagine a busy pizza restaurant where one chef is handling all orders without he
 
 Nebula Nexus will continue evolving to support additional cloud services, more sophisticated AI models, and even greater automation for cloud resource management.
 
-## Installation
+## Repository Structure
 
-1. Clone the repository.
-2. Install the required dependencies using `pip install -r requirements.txt`.
-3. Configure the AWS credentials and environment variables.
-4. Run the application using `python app.py`.
+```
+Model.ipynb     # Data cleaning, outlier removal, LSTM forecasting, AWS (boto3) scaling logic
+Dataset.csv     # Cloud usage data: CPU %, network in/out, usage windows
+index.html      # Monitoring dashboard UI
+login.html      # Dashboard login page
+first.html      # Landing page
+```
+
+## Getting Started
+
+```bash
+git clone https://github.com/harsh1235839/Nebula-Nexus.git
+cd Nebula-Nexus
+pip install -r requirements.txt
+```
+
+Set AWS credentials as environment variables (never hard-code them):
+
+```bash
+export AWS_ACCESS_KEY_ID=...
+export AWS_SECRET_ACCESS_KEY=...
+```
+
+Then open `Model.ipynb` in Jupyter and run the cells, and open `index.html` for the dashboard.
